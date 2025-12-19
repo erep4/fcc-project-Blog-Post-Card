@@ -1,0 +1,39 @@
+body {
+  background-color: rgb(35, 32, 29);
+}
+
+.blog-post-card {
+  background: white;
+  border-radius: 10px;
+  width: 500px;
+  text-align: center;
+}
+
+.post-img {
+  width: 100%;
+  border-bottom: solid black;
+  border-radius: 10px 10px 0 0;
+}
+
+.post-content {
+  padding: 5px;
+}
+
+.post-title,
+.post-excerpt {
+  color: rgb(1, 1, 1);
+  margin: 5px;
+}
+
+.read-more {
+  display: inline-block;
+  color: rgb(1, 1, 1);
+  background-color: rgb(167, 203, 203);
+  margin: 5px;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.read-more:hover {
+  background-color: rgb(93, 114, 114);
+}
